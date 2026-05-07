@@ -2,8 +2,8 @@ import { useEffect, useState } from "react";
 import {
   createRequest,
   getRequests,
-  SupportRequest,
-  CreateSupportRequestInput,
+  type SupportRequest,
+  type CreateSupportRequestInput,
 } from "../api/requestsApi";
 
 export function useRequests() {

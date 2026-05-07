@@ -1,4 +1,4 @@
-import { SupportRequest } from "../api/requestsApi";
+import { type SupportRequest } from "../api/requestsApi";
 
 type Props = {
   requests: SupportRequest[];
