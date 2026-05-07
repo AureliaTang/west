@@ -1,0 +1,18 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model SupportRequest {
+  id           Int      @id @default(autoincrement())
+  customerName String
+  email        String
+  category     String
+  message      String
+  status       String   @default("OPEN")
+  createdAt    DateTime @default(now())
+}
